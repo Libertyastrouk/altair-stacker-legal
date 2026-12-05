@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Altair Astro Stacker – Privacy and Licences</title>
+<style>
+  body { font-family: system-ui, Segoe UI, sans-serif; max-width: 46rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #1b1b1f; }
+  h1 { font-size: 1.6rem; } h2 { font-size: 1.2rem; margin-top: 2rem; }
+  code { background: #f2f2f5; padding: 0 .25rem; border-radius: 3px; }
+  @media (prefers-color-scheme: dark) { body { background: #121216; color: #e6e6ea; } code { background: #26262c; } }
+</style>
+</head>
+<body>
+<h1>Altair Astro Stacker</h1>
+<p>Astrophotography stacking and processing for Windows. This page holds the app's privacy policy and licence information.</p>
+
+<h2 id="privacy">Privacy policy</h2>
+<p><em>Last updated: 5 December 2026</em></p>
+<ul>
+  <li><strong>No personal data is collected.</strong> Altair has no account, no sign-in, no analytics, no advertising and no tracking.</li>
+  <li><strong>Your images stay on your PC.</strong> All stacking and processing runs locally. Your images, settings and logs are never uploaded.</li>
+  <li><strong>The only internet use</strong> is downloading a public star catalogue (Gaia data from zenodo.org) for plate solving and mosaics, and opening web links you click. Those sites see only an ordinary download request from your connection.</li>
+  <li>Settings and logs are kept in your own Windows user folder. The Microsoft Store version removes them when you uninstall it.</li>
+</ul>
+<p>Questions: <a href="mailto:darrell.p.brown1973@gmail.com">darrell.p.brown1973@gmail.com</a></p>
+
+<h2 id="licences">Licences</h2>
+<p>The full licence texts are included inside the app (its Licences screen) and in its <code>legal</code> folder. In summary:</p>
+<ul>
+  <li><strong>Siril</strong> (stacking engine), bundled unmodified, is licensed under the GNU General Public License v3. Its source code is available from <a href="https://siril.org">siril.org</a> and <a href="https://gitlab.com/free-astro/siril">gitlab.com/free-astro/siril</a>.</li>
+  <li><strong>Qt / PySide6</strong> (user interface) is used under the GNU Lesser General Public License v3. You may replace these libraries with your own build. See <code>LIBRARY_SOURCE_AND_REPLACEMENT.txt</code> in the app's <code>legal</code> folder.</li>
+  <li>Other open-source components (Python, NumPy, Astropy and others) are listed with their licences in <code>legal\COMPONENT_LICENCES</code> and <code>BUILD_DEPENDENCY_VERSIONS.txt</code>.</li>
+</ul>
+<h2 id="source">Source code downloads</h2>
+<p>Exact copies of the source code for the open-source components shipped in Altair Astro Stacker 1.0.0 (build 51) are kept here, so they stay available even if the original sites remove old versions:</p>
+<p><a href="https://github.com/Libertyastrouk/altair-stacker-legal/releases/tag/build51-sources">Source archives for build 51</a></p>
+<ul>
+  <li>Siril 1.4.5 – <code>siril-1.4.5.tar.bz2</code></li>
+  <li>Qt 6.12.1 – <code>qt-everywhere-src-6.12.1.tar.xz</code></li>
+  <li>Qt for Python (PySide6 / Shiboken6) 6.12.1 – <code>pyside-setup-everywhere-src-6.12.1.tar.xz</code></li>
+  <li>SEP 1.4.1 – <code>sep-1.4.1.tar.gz</code></li>
+  <li>FFmpeg 7.1 (inside OpenCV's video module) – <code>ffmpeg-7.1.tar.xz</code>, with the OpenCV build scripts in <code>opencv-python-94.tar.gz</code></li>
+</ul>
+<p><code>SHA256SUMS.txt</code> in the same place lets you check the downloads.</p>
+<p>If you need the source for any other bundled GPL or LGPL component, email <a href="mailto:darrell.p.brown1973@gmail.com">darrell.p.brown1973@gmail.com</a>.</p>
+</body>
+</html>
